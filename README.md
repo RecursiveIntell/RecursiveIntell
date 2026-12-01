@@ -1,118 +1,50 @@
 # Josh Stevenson · RecursiveIntell
 
-**Independent AI systems engineer | Agent runtimes, Rust infrastructure & reliable automation**
+**AI Systems Engineer** — Local-first agent runtimes, Rust infrastructure, and deterministic execution  
+`Rust` · `Python` · `C` · `Go` · `TypeScript` | Alabama, USA · Open to remote U.S. engineering roles and focused systems consulting
 
-I build local-first AI systems that make model-driven work **bounded, inspectable, and recoverable**. My focus is the infrastructure around the model: execution, authority, persistent memory, evaluation, and the evidence needed to distinguish a proposed action from a verified result.
+[Portfolio](https://www.recursiveintell.com/josh) · [Selected Work](https://recursiveintell.com/work) · [crates.io](https://crates.io/users/RecursiveIntell) · [LinkedIn](https://www.linkedin.com/in/josh-stevenson-063a4118b) · [Email](mailto:j.stevenson.cs@gmail.com)
 
-**Rust · Python · C · Go · TypeScript**  
-Alabama, USA · Open to remote U.S. engineering roles and focused systems consulting.
+I build local-first AI systems where **models propose, deterministic code enforces boundaries, and retained evidence backs every result**. My work spans governed agent runtimes, Rust memory and verification crates, vector/KV compression, and `no_std` embedded inference.
 
-[Portfolio](https://www.recursiveintell.com/josh) · [Selected work](https://recursiveintell.com/work) · [LinkedIn](https://www.linkedin.com/in/josh-stevenson-063a4118b) · [Email](mailto:j.stevenson.cs@gmail.com) · [crates.io](https://crates.io/users/RecursiveIntell)
+## Upstream & Open-Source Track Record
 
----
+- **[NVIDIA Personal AI Router (PAIR)](https://github.com/NVIDIA/Personal-AI-Router)** — Merged Go pull requests: [PR #62](https://github.com/NVIDIA/Personal-AI-Router/pull/62) (trust-change notifications after endorsement persistence) and [PR #139](https://github.com/NVIDIA/Personal-AI-Router/pull/139) (bounded TCP buffers in proxy regression tests).
+- **[Nous Research Hermes Agent](https://github.com/NousResearch/hermes-agent)** — Built downstream runtime extensions and demonstrations [highlighted by Teknium](https://x.com/Teknium/status/2084892532392276364). *(Ares is an independent downstream project, not an official Nous Research product.)*
+- **Published Packages** — Active Rust crate ecosystem on [crates.io](https://crates.io/users/RecursiveIntell) and npm packages including [`@recursiveintell/semantic-memory-mcp`](https://www.npmjs.com/package/@recursiveintell/semantic-memory-mcp).
 
-## Start here
+## Start Here
 
-| Project | What to look at |
-| :--- | :--- |
-| **[Ares](https://github.com/RecursiveIntell/Ares)** | Flagship AI agent workbench: managed releases, governed execution, continuity, and evidence-oriented integrations. |
-| **[Libraries](https://github.com/RecursiveIntell/Libraries)** | The reusable Rust substrate: memory, context governance, orchestration, verification, tool contracts, and compression. |
-| **[recursive-agent](https://github.com/RecursiveIntell/recursive-agent)** | Experimental Rust execution kernel and authenticated local daemon for bounded operations and verification. |
+| Project | Stack | What It Does |
+| :--- | :--- | :--- |
+| **[Ares](https://github.com/RecursiveIntell/Ares)** | Python, Rust (PyO3) | Flagship Hermes-compatible local AI workbench adding sealed [release custody](https://github.com/RecursiveIntell/Ares/tree/main/ares_runtime), [monotone authority & effect settlement](https://github.com/RecursiveIntell/Ares/blob/main/ares_runtime/authority.py), [context continuity](https://github.com/RecursiveIntell/Ares/tree/main/ares_runtime/continuity), and [native Rust wheels](https://github.com/RecursiveIntell/Ares/blob/main/agent/transports/ri_autoload.py). |
+| **[Gloss](https://github.com/RecursiveIntell/Gloss)** | Rust, Tauri 2, React | Local-first, privacy-preserving alternative to Google NotebookLM for source-grounded research and chat over Ollama. *(Source-distributed; Linux x86_64 primary target.)* |
+| **[turbo-quant](https://github.com/RecursiveIntell/turbo-quant)** | Rust, Python, C | Vector-compression sidecars implementing TurboQuant (ICLR 2026), PolarQuant, and QJL primitives with exact reranking and workload-scoped benchmark receipts. |
+| **[semantic-memory-mcp](https://github.com/RecursiveIntell/semantic-memory-mcp)** | Rust, SQLite, npm | Local-first MCP knowledge server (SQLite + FTS5 + vector search) with evidence-scored retrieval, contradiction detection, and adaptive routing ([npm](https://www.npmjs.com/package/@recursiveintell/semantic-memory-mcp)). |
+| **[esp32-s3-lstm-proof](https://github.com/RecursiveIntell/esp32-s3-lstm-proof)** & **[esp32-reusable](https://github.com/RecursiveIntell/esp32-reusable)** | Rust (`no_std`) | Reusable ESP32-S3 embedded AI crates and an H256 all-int8 character LSTM running at `39.52 chars/sec` on device. |
+| **[Libraries](https://github.com/RecursiveIntell/Libraries)** & **[recursive-agent](https://github.com/RecursiveIntell/recursive-agent)** | Rust | Shared Rust substrate ([context-governor](https://github.com/RecursiveIntell/Libraries/tree/main/context-governor), [claim-ledger](https://github.com/RecursiveIntell/Libraries/tree/main/claim-ledger), [forge-pilot](https://github.com/RecursiveIntell/Libraries/tree/main/forge-pilot), [mnemes](https://github.com/RecursiveIntell/mnemes), [ri-agent-graph](https://github.com/RecursiveIntell/ri-agent-graph)) and execution daemon powering Ares. |
 
-These projects share one engineering principle: **models propose; deterministic mechanisms enforce boundaries; retained evidence supports conclusions.**
+## Current R&D · Governed Recursive Improvement
 
-## Upstream contributions
-
-Two contributions to **[NVIDIA Personal AI Router (PAIR)](https://github.com/NVIDIA/Personal-AI-Router)** have been merged upstream:
-
-| Contribution | Engineering result |
-| :--- | :--- |
-| [NVIDIA PAIR #62](https://github.com/NVIDIA/Personal-AI-Router/pull/62) · Go | Trust-change notifications occur only after endorsement persistence succeeds. Regression coverage addresses failed writes, duplicate endorsements, re-pins, and concurrent submissions. |
-| [NVIDIA PAIR #139](https://github.com/NVIDIA/Personal-AI-Router/pull/139) · Go | Bounded TCP buffers in a proxy regression test so paced streaming reliably reaches backpressure within the test budget. |
-
-I also develop against [Nous Research's Hermes Agent](https://github.com/NousResearch/hermes-agent). My earlier enhanced Hermes demonstration was [highlighted by Teknium](https://x.com/Teknium/status/2084892532392276364). Upstream proposals are distinct from merged contributions; Ares is an independent downstream project, not an official Nous Research product.
-
-## Flagship · Ares Agent Workbench
-
-[Ares](https://github.com/RecursiveIntell/Ares) is where my independent infrastructure projects converge into an operator-controlled AI workbench. It preserves the Hermes-compatible agent experience while adding its own runtime control plane, isolated `ares` launcher, and `~/.ares` home.
-
-| Architectural layer | Ares-owned contribution |
-| :--- | :--- |
-| **Release custody** | Immutable materialized releases, activation grants, health checks, and atomic rollback. [Runtime source](https://github.com/RecursiveIntell/Ares/tree/main/ares_runtime) |
-| **Authority & effects** | Monotone attenuation of tool, target, time, and use-count authority; typed receipts; reserved, committed, released, or indeterminate effects. [Authority source](https://github.com/RecursiveIntell/Ares/blob/main/ares_runtime/authority.py) |
-| **Collaboration & continuity** | Owner-preserving collaboration contracts, rebuildable projections, versioned context contracts, specialist routing, and budgeted checkpoints. [Collaboration](https://github.com/RecursiveIntell/Ares/blob/main/ares_runtime/collaboration.py) · [Continuity](https://github.com/RecursiveIntell/Ares/tree/main/ares_runtime/continuity) |
-| **Native integration** | Installer-built PyO3 wheels for LLM Pipeline, Agent Graph, and Poly KV; Context Governor's native import is optional and not built by that installer. [Installer](https://github.com/RecursiveIntell/Ares/blob/main/install.sh) · [Native loader](https://github.com/RecursiveIntell/Ares/blob/main/agent/transports/ri_autoload.py) |
-| **Governed tool execution** | Semantic Memory, ClaimLedger, Context Governor, and Agent Graph MCP registration (Agent Graph disabled by default); separate operator-managed Recursive Agent daemon. [Integration boundaries](https://github.com/RecursiveIntell/Ares#capability-map) |
-
-Hermes supplies the compatible CLI/TUI, desktop, gateway, provider routing, tools, skills, MCP client, and scheduling surfaces. Ares adds the control plane and integration boundaries; it does not claim ownership of the inherited implementation.
-
-### Current R&D · governed recursive improvement
-
-I am building a bounded software-improvement loop across Ares, Libraries, and recursive-agent: propose a candidate change, bind it to explicit inputs and approval, execute and evaluate it, retain the evidence, and allow the promotion owner to decide whether it is eligible.
+Across [Ares](https://github.com/RecursiveIntell/Ares), [Libraries](https://github.com/RecursiveIntell/Libraries), and [recursive-agent](https://github.com/RecursiveIntell/recursive-agent), I am building a fail-closed loop for testing and promoting model-proposed code changes under explicit budgets and frozen evaluation inputs:
 
 ```text
-Candidate + frozen inputs
-          |
-          v
-Approval / policy / execution permit
-          |
-          v
-Bounded execution -> evaluation -> retained evidence
-                                      |
-                                      v
-                             Promotion decision
+Candidate + frozen inputs -> Policy & execution permit -> Bounded run + eval -> Retained evidence -> Promotion decision
 ```
 
-The aim is repeatable improvement without letting the proposing model redefine success, silently widen its authority, or turn an unverified result into accepted evidence.
+Recent PR-verified milestones (scoped test harnesses, not independent production benchmarks):
 
-**Selected engineering evidence** (November 30, 2026; links retain the historical details):
+- **[Libraries #113](https://github.com/RecursiveIntell/Libraries/pull/113)** *(Merged)* — Fixed-candidate campaign qualification (403 passing Forge tests, 57 targeted mutants killed).
+- **[Ares #291](https://github.com/RecursiveIntell/Ares/pull/291)** *(Merged)* — Behavior-preserving matcher refactor with zero diffs across 14,114 equivalence-probe cases.
+- **[Ares #292](https://github.com/RecursiveIntell/Ares/pull/292)** *(Open)* — Stale-line overwrite prevention eliminating reproduced unsafe applies while preserving 2,400 recoverable cases.
 
-| Case study | Reported result / status |
-| :--- | :--- |
-| [Libraries #113 — fixed-candidate campaign qualification](https://github.com/RecursiveIntell/Libraries/pull/113) | Merged. Real executor qualification with known-good and known-bad candidates, cold reopen, and refusal of bad-candidate promotion. PR reports 403 passing Forge tests and 57 targeted mutants killed. |
-| [Ares #291 — behavior-preserving matcher refactor](https://github.com/RecursiveIntell/Ares/pull/291) | Merged. PR reports zero differences across 14,114 equivalence-probe cases. |
-| [Ares #292 — stale-line overwrite prevention](https://github.com/RecursiveIntell/Ares/pull/292) | Open at this snapshot. PR reports elimination of reproduced unsafe applies in synthetic probes while preserving 2,400 recoverable cases; similarity-based staleness remains a limitation. |
+## How I Build
 
-These are scoped, PR-reported tests and experiments, not independent production benchmarks or proof of sustained autonomous self-improvement.
-
-## Selected systems & libraries
-
-### Memory, knowledge & orchestration
-
-| Project | Purpose |
-| :--- | :--- |
-| [semantic-memory-mcp](https://github.com/RecursiveIntell/semantic-memory-mcp) · [npm](https://www.npmjs.com/package/@recursiveintell/semantic-memory-mcp) | Local-first MCP memory: SQLite/FTS5, vector retrieval, reciprocal rank fusion, in-process Candle embeddings, witnessed retrieval, and governed tool profiles. |
-| [mnemes](https://github.com/RecursiveIntell/mnemes) | Multi-device memory control plane with device-owned shards, idempotent envelopes, and Ed25519-signed fact-create journal replication. |
-| [ri-agent-graph](https://github.com/RecursiveIntell/ri-agent-graph) | Rust graph execution with parallel branches, checkpoint/resume, HITL interrupts, engine digests, and signed receipts at the MCP adapter boundary. |
-| [context-governor](https://github.com/RecursiveIntell/Libraries/tree/main/context-governor) | Context compaction with explicit budgets, loss reports, receipts, and exact fallback references. |
-| [claim-ledger](https://github.com/RecursiveIntell/Libraries/tree/main/claim-ledger) | Deterministic, hash-chained claim and provenance events; evidence and authority remain separate from candidate search. |
-| [forge-pilot](https://github.com/RecursiveIntell/Libraries/tree/main/forge-pilot) | Closed-loop orchestration over existing evidence, verification, and policy owners. |
-
-### Inference, compression & edge AI
-
-| Project | Purpose |
-| :--- | :--- |
-| [turbo-quant](https://github.com/RecursiveIntell/turbo-quant) | Experimental Rust/C vector-compression sidecars using PolarQuant, TurboQuant-family and QJL techniques, packed formats, exact-rerank receipts, and KV shadow experiments. No paper-parity or universal speedup claim. |
-| [proveKV](https://github.com/RecursiveIntell/proveKV) | Content-addressed shared-prefix KV-cache experiments. The N=8 aggregate continuation fixture reports +236.44% perplexity versus the f32 oracle; PPL neutrality is not established. |
-| [esp32-reusable](https://github.com/RecursiveIntell/esp32-reusable) | Reusable `no_std` Rust crates for embedded inference, fixed-capacity escalation payloads, deterministic sensor policy, and board/display utilities. |
-| [ESP32-S3 LSTM experiment](https://github.com/RecursiveIntell/esp32-s3-lstm-proof) | Repository-reported 39.52 characters/sec on an H256 all-int8 character LSTM. Character throughput is not measured LLM tokenizer throughput. |
-
-### Applied software
-
-**[Gloss](https://github.com/RecursiveIntell/Gloss)** — Local-first Rust/Tauri desktop notebook for source-grounded research and chat, with explicit retrieval scope and source receipts. Source-distributed and under active development; no tagged end-user binary release is claimed.
-
-## Engineering approach
-
-- **Local-first by design:** explicit provider and data boundaries; local storage where appropriate.
-- **Deterministic control:** typed contracts, bounded effects, fail-closed admission, and authority that cannot silently expand.
-- **Provenance:** canonical records with append/supersession where applicable; rebuildable projections rather than competing sources of truth.
-- **Verification:** regression tests, comparative experiments, targeted mutation tests, and scope-specific receipts.
-- **Recoverability:** explicit uncertain outcomes, reproducible state, release rollback, and operator control.
-
-I distinguish source implementation, installation, activation, exercised behavior, and operational qualification. A passing test suite or an available tool is not proof that every deployment or workflow succeeds.
+- **Local-first & inspectable:** Software runs on user-owned hardware with explicit state, cryptographic receipts, and replayable boundaries.
+- **Deterministic guardrails:** Typed tool contracts, monotone authority limits, and fail-closed defaults wrap stochastic models.
+- **Honest measurements:** Benchmarks stay scoped to exact workloads, and negative results stay public alongside wins—for example, [proveKV](https://github.com/RecursiveIntell/proveKV) explicitly documents a `+236.44%` perplexity regression on its N=8 shared-prefix fixture rather than hiding it.
+- **Full-stack systems depth:** Comfortable moving from Python agent orchestration and PyO3 bridges down to `no_std` Rust firmware.
 
 ---
 
-**Interested in working together?** I am particularly interested in AI agent infrastructure, Rust systems engineering, evaluation and reliability, local inference, and memory/knowledge systems.
-
-[Contact](mailto:j.stevenson.cs@gmail.com) · [Portfolio & crate library](https://www.recursiveintell.com/portfolio) · [GitHub repositories](https://github.com/RecursiveIntell?tab=repositories) · [crates.io packages](https://crates.io/users/RecursiveIntell)
+Interested in working together or discussing agent infrastructure? Reach out by [email](mailto:j.stevenson.cs@gmail.com) or browse the full [portfolio & crate library](https://www.recursiveintell.com/portfolio) and [GitHub repositories](https://github.com/RecursiveIntell?tab=repositories).
