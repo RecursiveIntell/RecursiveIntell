@@ -36,7 +36,7 @@ Recent PR-verified milestones (scoped test harnesses, not independent production
 
 - **[Libraries #113](https://github.com/RecursiveIntell/Libraries/pull/113)** *(Merged)* — Fixed-candidate campaign qualification (403 passing Forge tests, 57 targeted mutants killed).
 - **[Ares #291](https://github.com/RecursiveIntell/Ares/pull/291)** *(Merged)* — Behavior-preserving matcher refactor with zero diffs across 14,114 equivalence-probe cases.
-- **[Ares #292](https://github.com/RecursiveIntell/Ares/pull/292)** *(Open)* — Stale-line overwrite prevention eliminating reproduced unsafe applies while preserving 2,400 recoverable cases.
+- **[Ares #292](https://github.com/RecursiveIntell/Ares/pull/292)** *(Merged)* — Stale-line overwrite prevention eliminating reproduced unsafe applies while preserving 2,400 recoverable cases.
 
 ## How I Build
 
